@@ -1,1 +1,1 @@
-# Divi 
+# Documentation links and recommended blog posts to be added 

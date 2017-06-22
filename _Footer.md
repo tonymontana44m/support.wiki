@@ -1,4 +1,4 @@
-Questions or need help?
+Questions or need help? Please post in our #support Slack channel. Don’t be shy! 😃 
 
 We provide [detailed changes for each Guard release](https://github.com/guard/guard/releases).
 

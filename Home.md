@@ -8,7 +8,6 @@ Welcome to the support wiki!
 <th>Onboarding</th>
 <th>Divi</th>
 <th>Extra</th>
-<th>Divi Builder</th>
 </tr>
 </thead>
 <tbody>
@@ -16,10 +15,19 @@ Welcome to the support wiki!
 <td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
 <td><img src="https://www.elegantthemes.com/img/divi.png"></td>
 <td><img src="https://www.elegantthemes.com/img/extra.png"></td>
-<td><img src="https://www.elegantthemes.com/img/divi_builder.png"></td>
 </tr>
 <tr>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
+</td>
+<tr>
+<td><img src="https://www.elegantthemes.com/img/bloom.png"></td>
+<td><img src="https://www.elegantthemes.com/img/divi_builder.png"></td>
+<td><img src="https://www.elegantthemes.com/img/monarch.png"></td>
+</tr>
+<tr>
+<th>Bloom</th>
+<th>Divi Builder</th>
+<th>Monarch</th>
+</tr>

@@ -8,15 +8,15 @@ Welcome to the support wiki!
 <th>Onboarding</th>
 <th>Divi</th>
 <th>Extra</th>
-<th>Bloom</th>
+<th>Divi Builder</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
 <td><img src="https://www.elegantthemes.com/img/divi.png"></td>
-<td><img src="/snowplow/snowplow/wiki/images/tools.png"></td>
-<td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
+<td><img src="https://www.elegantthemes.com/img/extra.png"></td>
+<td><img src="https://www.elegantthemes.com/img/divi_builder.png"></td>
 </tr>
 <tr>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>

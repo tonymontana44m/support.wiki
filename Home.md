@@ -17,17 +17,12 @@ Welcome to the support wiki!
 <td><img src="https://www.elegantthemes.com/img/extra.png"></td>
 </tr>
 <tr>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
-</td>
+<th>Bloom</th>
+<th>Divi Builder</th>
+<th>Monarch</th>
+</tr>
 <tr>
 <td><img src="https://www.elegantthemes.com/img/bloom.png"></td>
 <td><img src="https://www.elegantthemes.com/img/divi_builder.png"></td>
 <td><img src="https://www.elegantthemes.com/img/monarch.png"></td>
-</tr>
-<tr>
-<th>Bloom</th>
-<th>Divi Builder</th>
-<th>Monarch</th>
 </tr>

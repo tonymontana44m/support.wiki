@@ -13,8 +13,8 @@ Welcome to the support wiki!
 </thead>
 <tbody>
 <tr>
-<td><img src="https://www.elegantthemes.com/img/divi.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
+<td><img src="https://www.elegantthemes.com/img/divi.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/tools.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
 </tr>
@@ -23,4 +23,3 @@ Welcome to the support wiki!
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
-

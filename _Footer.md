@@ -1,7 +1,4 @@
-This wiki and the Guard [README](https://github.com/guard/guard#readme) document contains a
-lot of information, please take your time and read these instructions carefully.
-
-If you run into any trouble, you may start by [understanding how Guard works](https://github.com/guard/guard/wiki/Understanding-Guard).
+Questions or need help?
 
 We provide [detailed changes for each Guard release](https://github.com/guard/guard/releases).
 

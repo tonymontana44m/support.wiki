@@ -5,10 +5,10 @@ Welcome to the support wiki!
 <table>
 <thead>
 <tr>
-<th>About Snowplow</th>
-<th>Project &amp; Community</th>
-<th>Setup Guide</th>
-<th>Technical Documentation</th>
+<th>Onboarding</th>
+<th>Divi</th>
+<th>Extra</th>
+<th>Bloom</th>
 </tr>
 </thead>
 <tbody>

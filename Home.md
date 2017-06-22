@@ -1,7 +1,6 @@
 Welcome to the support wiki!
 
 <table>
-<thead>
 <tr>
 <th>Onboarding</th>
 <th>Divi</th>

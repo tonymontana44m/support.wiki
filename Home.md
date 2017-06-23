@@ -1,4 +1,4 @@
-### Welcome to the support wiki!
+## Welcome to the support wiki!
 
 <table>
 <tr>

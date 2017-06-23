@@ -3,12 +3,6 @@
 **Section Title**  
 - [Divi Overview](Divi-overview)  
 
-**Thanks**
-- Sponsors  
-- [Software and services](Software-and-services-thanks)
-- [Contributors](Our-contributors)  
+**FAQ**
 
 **External resources**  
-- [Snowplow Analytics website](http://snowplowanalytics.com)  
-- [Snowplow on the Keplar blog](http://www.keplarllp.com/blog/category/snowplow)  
-- [Snowplow Google Group](https://groups.google.com/forum/#!forum/snowplow-user)

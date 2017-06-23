@@ -2,9 +2,6 @@
 
 **Section Title**  
 - [Divi Overview](Divi-overview)  
-- [[Technical architecture|Technical-architecture]]  
-- [[Developer FAQ]]  
-- [Roadmap](Product-roadmap)  
 
 **Thanks**
 - Sponsors  

@@ -1,7 +1,7 @@
 **Divi** 
 
 **Section Title**  
-- [Snowplow overview](Snowplow-overview)  
+- [Divi Overview](Divi-overview)  
 - [[Technical architecture|Technical-architecture]]  
 - [[Developer FAQ]]  
 - [Roadmap](Product-roadmap)  

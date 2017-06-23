@@ -1,1 +1,1 @@
-# Divi Overview and Resources 
+# Divi Overview

@@ -1,5 +1,6 @@
 ### Welcome to the support wiki!
 
+## Quick navigation
 <table>
 <tr>
 <th>[[Onboarding|Onboarding-overview]]</th>

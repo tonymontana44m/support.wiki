@@ -6,8 +6,13 @@
 [[Divi Builder|Divi Builder Plugin-overview]] *|*
 [[Monarch|Monarch-overview]]
 
+<<<<<<< HEAD
 **Bloom**  
 - [Bloom Overview](Bloom-overview)  
+=======
+**Extra Overview**  
+- [Extra Overview](Extra-overview)  
+>>>>>>> origin/master
 
 **FAQ**
 

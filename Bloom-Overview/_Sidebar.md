@@ -6,8 +6,8 @@
 [[Divi Builder|Divi Builder Plugin-overview]] *|*
 [[Monarch|Monarch-overview]]
 
-**Bloom Overview**  
-- [Bloom Overview](Bloom-overview)  
+**Onboarding Overview**  
+- [Onboarding Overview](Bloom-overview)  
 
 **FAQ**
 

@@ -2,9 +2,9 @@
 
 <table>
 <tr>
-<th>Onboarding</th>
-<th>Divi</th>
-<th>Extra</th>
+<th>[[Onboarding|Onboarding-overview]]</th>
+<th>[[Divi|Divi-overview]]</th>
+<th>[[Extra|Extra-overview]]</th>
 </tr>
 </thead>
 <tbody>
@@ -14,9 +14,9 @@
 <td><img src="https://www.elegantthemes.com/img/extra.png"></td>
 </tr>
 <tr>
-<th>Bloom</th>
-<th>Divi Builder</th>
-<th>Monarch</th>
+<th>[[Bloom|Bloom-overview]]</th>
+<th>[[Divi Builder|Divi Builder Plugin-overview]]</th>
+<th>[[Monarch|Monarch-overview]]</th>
 </tr>
 <tr>
 <td><img src="https://www.elegantthemes.com/img/bloom.png"></td>

@@ -6,8 +6,8 @@
 [[Divi Builder|Divi Builder Plugin-overview]] *|*
 [[Monarch|Monarch-overview]]
 
-**Divi**  
-- [Divi Overview](Divi-overview)  
+**Divi Builder**  
+- [Divi Builder Overview](Divi-builder-plugin-overview)  
 
 **FAQ**
 

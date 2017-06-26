@@ -11,4 +11,4 @@
 
 **FAQ**
 
-**External resources**  
+**Useful Blog Posts**  

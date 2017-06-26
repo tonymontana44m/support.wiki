@@ -1,4 +1,4 @@
-Welcome to the ET Support Wiki! This wiki is a resource for all members of the Support Team. 
+Welcome to the ET Support Wiki!  
 
 ## Quick navigation
 <table>
